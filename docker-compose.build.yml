@@ -1,9 +1,10 @@
 services:
-  todo-app-bootstrap:
+  todo-app-angular:
     build:
       context: .
       dockerfile: Dockerfile
-    container_name: todo-bootstrap
+    image: jannpierre/gestor-tareas-angular:latest
+    container_name: gestor-tareas-angular-build
     ports:
-      - "8082:80"
+      - "8088:80"
     restart: unless-stopped
